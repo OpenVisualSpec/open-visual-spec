@@ -15,6 +15,7 @@ The project introduces a human-readable command layer such as:
 /REALISTIC
 /PORTRAIT
 /BLUEPRINT
+```
 
 These are user-defined semantic macros. They are not official commands, API parameters, or privileged capabilities of any AI provider unless that provider explicitly documents them as such.
 
