@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "OpenVisualSpec Visual Intent",
+  "description": "PROPOSED structural JSON Schema for OpenVisualSpec Visual Intent version 0.1.0. It encodes the established field names and semantic descriptions only. Field types, cardinality, requiredness, validation rules, serialization extensions, and compatibility semantics are deliberately not asserted because they are not established by the inspected Project Sources.",
+  "type": "object",
+  "properties": {
+    "subject": {
+      "description": "What is being represented?"
+    },
+    "purpose": {
+      "description": "Why is the visual being created?"
+    },
+    "medium": {
+      "description": "What visual medium or rendering approach is desired?"
+    },
+    "composition": {
+      "description": "How should the visual elements be arranged?"
+    },
+    "framing": {
+      "description": "What viewpoint, camera perspective, or framing is required?"
+    },
+    "lighting": {
+      "description": "What lighting conditions or tonal treatment are desired?"
+    },
+    "colour": {
+      "description": "What colour palette or colour constraints apply?"
+    },
+    "typography": {
+      "description": "What textual, typographic, or labelling requirements apply?"
+    },
+    "environment": {
+      "description": "What setting, background, or surrounding context is required?"
+    },
+    "mood": {
+      "description": "What emotional or visual tone is intended?"
+    },
+    "constraints": {
+      "description": "What must be included, excluded, preserved, limited, or avoided?"
+    },
+    "output": {
+      "description": "What aspect ratio, format, resolution, orientation, or delivery requirements apply?"
+    },
+    "references": {
+      "description": "What supplied images, documents, data, or other reference materials inform the intended result?"
+    }
+  }
+}
